@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* :root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 0, 0, 0;
+  --background-end-rgb: 255, 255, 255;
+} */
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+} */
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  color: white;
+  background: black;
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+/* .fontfamilyinter {
+  font-family: 'Inter', sans-serif;
+} */
+.fontfamilyanton {
+  font-family: 'Anton', sans-serif;
+}
+.containe {
+  width: 80%;
+  height: 100%;
+  margin: 0 auto;
+}
+.scrollbarcustom::-webkit-scrollbar {
+  width: 20px;
+}
+.scrollbarcustom::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px grey;
+  border-radius: 10px;
+  -webkit-border-radius:10px;
+  -moz-border-radius:10px;
+  -ms-border-radius:10px;
+  -o-border-radius:10px;
+}
+.scrollbarcustom::-webkit-scrollbar-thumb {
+  background: #D7FB00;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.scrollbarcustom::-webkit-scrollbar-thumb:hover {
+  background: #9fb138;
+}
+.active {
+  background-color: #fff;
+}
